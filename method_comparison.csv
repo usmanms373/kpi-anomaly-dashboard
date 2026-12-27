@@ -1,0 +1,6 @@
+method,precision,recall,f1,alarms
+SLA rules v1,0.23,0.68,0.34,230
+SLA rules v2,1.0,1.0,1.0,76
+Z-score,1.0,0.41,0.58,31
+Robust z (MAD),0.71,0.99,0.82,106
+IsolationForest,1.0,0.89,0.94,68
